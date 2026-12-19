@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Euler Nexus | Mathematics Universe</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">Σ EULER<br><span>NEXUS</span><small>MATHEMATICS UNIVERSE</small></div>
+    <nav id="nav">
+      <button class="nav-link active" data-page="home">⌂ Home Universe</button>
+      <button class="nav-link" data-page="concepts">✦ Key Concepts</button>
+      <button class="nav-link" data-page="theorem">∑ Euler's Theorem</button>
+      <button class="nav-link" data-page="totient">φ Totient Function</button>
+      <button class="nav-link" data-page="coprime">◎ Co-prime Numbers</button>
+      <button class="nav-link" data-page="prime">✧ Prime Explorer</button>
+      <button class="nav-link" data-page="modular">⌁ Modular Arithmetic</button>
+      <button class="nav-link" data-page="inverse">↗ Modular Inverse</button>
+      <button class="nav-link" data-page="graphs">▥ Graph Studio</button>
+      <button class="nav-link" data-page="galaxy">✦ Prime Galaxy</button>
+      <button class="nav-link" data-page="cards">▣ Formula Cards</button>
+      <button class="nav-link" data-page="challenge">⚡ Daily Challenge</button>
+      <button class="nav-link" data-page="assistant">✧ Math Assistant</button>
+      <button class="nav-link" data-page="videos">▷ Video Academy</button>
+      <button class="nav-link" data-page="certificate">🏆 Certificate</button>
+    </nav>
+    <div class="side-bottom">
+      <span class="status-dot"></span> ALL SYSTEMS READY
+      <button id="themeBtn" class="theme-btn">◐ Change Theme</button>
+      <small>Euler Nexus · Learning Edition</small>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div><span class="eyebrow">MATHEMATICS / INTERACTIVE LAB</span><h2 id="pageTitle">Home Universe</h2></div>
+      <div class="top-actions"><span class="live-pill">● LIVE LAB</span><button id="soundBtn" class="small-btn">♫ Sound: Off</button></div>
+    </header>
+
+    <section class="page active" id="home">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">WELCOME TO THE MATHEMATICS UNIVERSE</span>
+          <h1>Discover the<br><span>Power of Numbers.</span></h1>
+          <p>Explore Euler's Theorem through interactive experiments, mathematical graphics and smart learning tools.</p>
+          <button class="primary-btn" data-go="theorem">Explore Euler's Theorem ↗</button>
+        </div>
+        <div class="orbit-art">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="orbit-core">φ<br><small>n</small></div>
+          <i class="star s1">✦</i><i class="star s2">✧</i><i class="star s3">✦</i>
+        </div>
+      </div>
+      <div class="section-heading"><div><span class="eyebrow">YOUR LEARNING SPACE</span><h2>Explore the Universe</h2></div><span class="muted">Choose a module to begin</span></div>
+      <div class="card-grid">
+        <article class="feature-card" data-go="theorem"><b class="icon">∑</b><h3>Euler's Theorem</h3><p>Understand the theorem and verify it with values.</p><span>Explore module ↗</span></article>
+        <article class="feature-card" data-go="totient"><b class="icon">φ</b><h3>Totient Function</h3><p>Discover how many numbers are co-prime to n.</p><span>Explore module ↗</span></article>
+        <article class="feature-card" data-go="graphs"><b class="icon">▥</b><h3>Graph Studio</h3><p>Visualize number patterns with live graphs.</p><span>Explore module ↗</span></article>
+        <article class="feature-card" data-go="galaxy"><b class="icon">✧</b><h3>Prime Galaxy</h3><p>Explore prime numbers in a visual universe.</p><span>Explore module ↗</span></article>
+      </div>
+      <div class="two-col">
+        <div class="panel"><span class="eyebrow">THE MAIN FORMULA</span><div class="big-formula">a<sup>φ(n)</sup> ≡ 1 (mod n)</div><p>When a and n are co-prime, raising a to the power φ(n) leaves remainder 1 when divided by n.</p></div>
+        <div class="panel progress-panel"><span class="eyebrow">YOUR LEARNING JOURNEY</span><h2 id="progressText">0% completed</h2><div class="progress-track"><div id="progressBar"></div></div><p class="muted">Complete a quiz to build your progress.</p></div>
+      </div>
+    </section>
+
+    <section class="page" id="concepts">
+      <div class="page-intro"><span class="eyebrow">FOUNDATION OF THE THEOREM</span><h1>Key Mathematical Concepts</h1><p>Learn the building blocks behind Euler's Theorem.</p></div>
+      <div class="concept-grid">
+        <article class="concept-card"><div class="concept-symbol">∑</div><h3>Euler's Theorem</h3><div class="formula">a<sup>φ(n)</sup> ≡ 1 (mod n)</div><p>If gcd(a,n) = 1, then the remainder of a raised to φ(n), divided by n, is 1.</p><span class="tag">Main theorem</span></article>
+        <article class="concept-card"><div class="concept-symbol">φ</div><h3>Euler Totient Function</h3><div class="formula">φ(n) = n ∏ (1 − 1/p)</div><p>Counts positive integers up to n that are relatively prime to n.</p><span class="tag">Number theory</span></article>
+        <article class="concept-card"><div class="concept-symbol">◎</div><h3>Co-prime Numbers</h3><div class="formula">gcd(a,n) = 1</div><p>Two integers are co-prime when their greatest common divisor is 1.</p><span class="tag">Important condition</span></article>
+        <article class="concept-card"><div class="concept-symbol">✦</div><h3>Prime Factorization</h3><div class="formula">n = p₁ × p₂ × ...</div><p>Writing a number as a product of prime factors helps calculate φ(n).</p><span class="tag">Factorization</span></article>
+        <article class="concept-card"><div class="concept-symbol">%</div><h3>Modular Arithmetic</h3><div class="formula">a mod n = r</div><p>It studies remainders after division by a positive integer n.</p><span class="tag">Remainders</span></article>
+        <article class="concept-card"><div class="concept-symbol">↗</div><h3>Modular Inverse</h3><div class="formula">a × x ≡ 1 (mod n)</div><p>The inverse x exists when gcd(a,n) = 1.</p><span class="tag">Advanced concept</span></article>
+      </div>
+      <div class="panel tip-panel"><b>Remember:</b> Euler's Theorem can be applied only when a and n are co-prime and n is a positive integer.</div>
+    </section>
+
+    <section class="page" id="theorem">
+      <div class="page-intro"><span class="eyebrow">INTERACTIVE EXPERIMENT</span><h1>Euler Theorem Verifier</h1><p>Enter values and see the theorem verified step by step.</p></div>
+      <div class="panel">
+        <div class="input-grid"><label>Enter a<input id="eA" type="number" value="3" min="1"></label><label>Enter n<input id="eN" type="number" value="10" min="2"></label></div>
+        <button class="primary-btn" id="verifyBtn">Verify Theorem →</button>
+        <div class="result-box" id="theoremResult">Your mathematical solution will appear here.</div>
+      </div>
+      <div class="two-col">
+        <div class="panel"><h3>What does it mean?</h3><p>If a and n are co-prime, raising a to the power φ(n) gives remainder 1 when divided by n.</p></div>
+        <div class="panel"><h3>Important condition</h3><p>The numbers a and n must be co-prime. That means gcd(a,n) = 1.</p></div>
+      </div>
+    </section>
+
+    <section class="page" id="totient">
+      <div class="page-intro"><span class="eyebrow">NUMBER THEORY LAB</span><h1>Euler Totient Function</h1><p>Calculate φ(n) and see the co-prime numbers.</p></div>
+      <div class="panel"><label>Enter a positive integer n<input id="phiN" type="number" min="1" max="500" value="10"></label><button class="primary-btn" id="phiBtn">Calculate φ(n)</button><div id="phiResult" class="result-box">φ(10) = 4 · Co-prime numbers: 1, 3, 7, 9</div></div>
+      <div class="panel"><h3>Totient visualization</h3><canvas id="totientChart"></canvas></div>
+    </section>
+
+    <section class="page" id="coprime">
+      <div class="page-intro"><span class="eyebrow">GCD EXPLORER</span><h1>Co-prime Numbers</h1><p>Check whether two numbers are relatively prime.</p></div>
+      <div class="panel"><div class="input-grid"><label>First number<input id="coA" type="number" value="8"></label><label>Second number<input id="coB" type="number" value="15"></label></div><button class="primary-btn" id="coBtn">Check Co-prime</button><div id="coResult" class="result-box">Try 8 and 15.</div></div>
+    </section>
+
+    <section class="page" id="prime">
+      <div class="page-intro"><span class="eyebrow">FACTOR LABORATORY</span><h1>Prime Factor Explorer</h1><p>Break down a number into its prime factors.</p></div>
+      <div class="panel"><label>Enter a number<input id="primeN" type="number" min="2" max="1000000" value="60"></label><button class="primary-btn" id="primeBtn">Explore Factors</button><div id="primeResult" class="result-box">60 = 2 × 2 × 3 × 5</div><div id="factorVisual" class="factor-visual"></div></div>
+    </section>
+
+    <section class="page" id="modular">
+      <div class="page-intro"><span class="eyebrow">REMAINDER LAB</span><h1>Modular Arithmetic</h1><p>Explore powers and remainders.</p></div>
+      <div class="panel"><div class="input-grid"><label>Base a<input id="modA" type="number" value="3"></label><label>Exponent k<input id="modK" type="number" value="4"></label><label>Modulus n<input id="modN" type="number" value="10"></label></div><button class="primary-btn" id="modBtn">Calculate Remainder</button><div id="modResult" class="result-box">3⁴ mod 10 = 1</div></div>
+    </section>
+
+    <section class="page" id="inverse">
+      <div class="page-intro"><span class="eyebrow">ADVANCED NUMBER THEORY</span><h1>Modular Inverse</h1><p>Find x such that a × x ≡ 1 (mod n).</p></div>
+      <div class="panel"><div class="input-grid"><label>Enter a<input id="invA" type="number" value="3"></label><label>Enter n<input id="invN" type="number" value="11"></label></div><button class="primary-btn" id="invBtn">Find Inverse</button><div id="invResult" class="result-box">The inverse of 3 modulo 11 is 4.</div></div>
+    </section>
+
+    <section class="page" id="graphs">
+      <div class="page-intro"><span class="eyebrow">VISUAL MATHEMATICS</span><h1>Live Graph Studio</h1><p>Five different ways to explore number patterns.</p></div>
+      <div class="graph-grid">
+        <div class="panel"><h3>1. Totient Function</h3><canvas id="gTotient"></canvas></div>
+        <div class="panel"><h3>2. Prime / Composite Pattern</h3><canvas id="gPrime"></canvas></div>
+        <div class="panel"><h3>3. Remainder Pattern</h3><canvas id="gRemainder"></canvas></div>
+        <div class="panel"><h3>4. GCD Distribution</h3><canvas id="gGcd"></canvas></div>
+        <div class="panel graph-wide"><h3>5. Power Modulo Pattern</h3><canvas id="gPower"></canvas></div>
+      </div>
+    </section>
+
+    <section class="page" id="galaxy">
+      <div class="page-intro"><span class="eyebrow">NUMBER CONSTELLATION</span><h1>Prime Number Galaxy</h1><p>Prime numbers highlighted in a mathematical constellation.</p></div>
+      <div class="panel"><div class="galaxy" id="galaxyGrid"></div><p class="muted">Highlighted circles represent prime numbers from 1 to 100.</p></div>
+    </section>
+
+    <section class="page" id="cards">
+      <div class="page-intro"><span class="eyebrow">QUICK REVISION</span><h1>Formula Memory Cards</h1><p>Click a card to flip and reveal its explanation.</p></div>
+      <div class="card-grid" id="formulaCards">
+        <article class="flip-card"><div class="flip-inner"><div class="flip-front"><span>01 / THEOREM</span><strong>a<sup>φ(n)</sup> ≡ 1 (mod n)</strong><small>Click to reveal</small></div><div class="flip-back"><h3>Euler's Theorem</h3><p>Valid when gcd(a,n) = 1.</p></div></div></article>
+        <article class="flip-card"><div class="flip-inner"><div class="flip-front"><span>02 / TOTIENT</span><strong>φ(p) = p − 1</strong><small>Click to reveal</small></div><div class="flip-back"><h3>Prime Totient</h3><p>For prime p, every integer from 1 to p−1 is co-prime to p.</p></div></div></article>
+        <article class="flip-card"><div class="flip-inner"><div class="flip-front"><span>03 / GCD</span><strong>gcd(a,n) = 1</strong><small>Click to reveal</small></div><div class="flip-back"><h3>Co-prime Condition</h3><p>The greatest common divisor must equal 1.</p></div></div></article>
+        <article class="flip-card"><div class="flip-inner"><div class="flip-front"><span>04 / MODULAR</span><strong>a mod n = r</strong><small>Click to reveal</small></div><div class="flip-back"><h3>Remainder</h3><p>r is the remainder after dividing a by n.</p></div></div></article>
+      </div>
+    </section>
+
+    <section class="page" id="challenge">
+      <div class="page-intro"><span class="eyebrow">TEST YOUR KNOWLEDGE</span><h1>Daily Math Challenge</h1><p>Answer the questions and earn learning points.</p></div>
+      <div class="panel quiz-panel"><div class="quiz-top"><span id="questionCount">QUESTION 1 / 5</span><span id="quizScore">Score: 0</span></div><div class="progress-track"><div id="quizProgress"></div></div><h2 id="questionText"></h2><div id="answers" class="answer-list"></div><p id="quizFeedback"></p><button id="nextQuestion" class="primary-btn" disabled>Next Question →</button></div>
+    </section>
+
+    <section class="page" id="assistant">
+      <div class="page-intro"><span class="eyebrow">YOUR STUDY COMPANION</span><h1>Math Learning Assistant</h1><p>Ask a question about Euler's Theorem and its key concepts.</p></div>
+      <div class="panel assistant-panel"><div class="assistant-message">✦ Hello! Ask me about Euler's Theorem, totient, co-prime numbers, modular arithmetic or prime numbers.</div><div class="assistant-input"><input id="askInput" placeholder="Example: What is φ(10)?"><button class="primary-btn" id="askBtn">Ask ↗</button></div><div id="assistantReply" class="result-box">Your explanation will appear here.</div></div>
+    </section>
+
+    <section class="page" id="videos">
+      <div class="page-intro"><span class="eyebrow">WATCH & LEARN</span><h1>Video Academy</h1><p>Open topic-specific learning videos on YouTube.</p></div>
+      <div class="card-grid">
+        <a class="feature-card video-card" href="https://www.youtube.com/results?search_query=Euler+theorem+number+theory" target="_blank"><b class="icon">▷</b><h3>Euler's Theorem</h3><p>Learn the theorem and worked examples.</p><span>Watch videos ↗</span></a>
+        <a class="feature-card video-card" href="https://www.youtube.com/results?search_query=Euler+totient+function" target="_blank"><b class="icon">▷</b><h3>Totient Function</h3><p>Understand φ(n) with examples.</p><span>Watch videos ↗</span></a>
+        <a class="feature-card video-card" href="https://www.youtube.com/results?search_query=modular+arithmetic+explained" target="_blank"><b class="icon">▷</b><h3>Modular Arithmetic</h3><p>Learn modular operations.</p><span>Watch videos ↗</span></a>
+        <a class="feature-card video-card" href="https://www.youtube.com/results?search_query=prime+factorization+and+coprime+numbers" target="_blank"><b class="icon">▷</b><h3>Prime & Co-prime</h3><p>Explore factors and GCD.</p><span>Watch videos ↗</span></a>
+      </div>
+    </section>
+
+    <section class="page" id="certificate">
+      <div class="page-intro"><span class="eyebrow">YOUR ACHIEVEMENT</span><h1>Certificate Studio</h1><p>Generate a printable certificate after completing your learning challenge.</p></div>
+      <div class="panel"><label>Student name<input id="studentName" placeholder="Enter your name"></label><div class="certificate" id="certificatePaper"><span>Σ EULER NEXUS</span><h1>Certificate of Achievement</h1><p>This certificate is proudly presented to</p><h2 id="certName">Your Name</h2><p>For completing the Euler Nexus Mathematics Learning Challenge.</p><strong>MATHEMATICS · NUMBER THEORY</strong><div class="cert-footer"><span>Euler Nexus Learning Lab</span><span id="certDate"></span></div></div><button class="primary-btn" id="printCert">Print / Save Certificate</button></div>
+    </section>
+    <footer>Σ EULER NEXUS <span>Explore • Experiment • Understand</span></footer>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
